@@ -91,6 +91,10 @@ Hey, fellow human! I'm [Avishkar Seth](https://avishkarseth.github.io/#home), a 
 
 ### 2026
 
+- 🚁 [Reliability-Aware Control for Cooperative Flight](https://icst.au/icst2026/doc/Final-Program-ICST2026.pdf), 19th International Conference on Sensing Technology (ICST 2026), Authors: S. Moonjelil, S. Dsouza, M. Kumble, A. James, A. Seth, S. C. Mukhopadhyay.
+
+- 🚗 [Development and Comparative Evaluation of a 1:10-Scale Autonomous Driving Platform Using Adaptive Centroid-Based and CNN-Based Lane Following](https://icst.au/icst2026/doc/Final-Program-ICST2026.pdf), 19th International Conference on Sensing Technology (ICST 2026), Authors: M. S. Saeed, N. Cavanaugh, A. James, A. Seth, S. C. Mukhopadhyay.
+
 - 🚁 [Cooperative UAV Payload Transport with Autonomous Navigation](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=bAMQU8MAAAAJ&sortby=pubdate&citation_for_view=bAMQU8MAAAAJ:qUcmZB5y_30C), 2nd International Conference on Drones and Unmanned Systems (DAUS 2026), Authors: A. James, A. Seth, et al.
 
 - 🤖 [ModCAM: Scalable Multi-UAV System for Cooperative Aerial Manipulation](https://doi.org/10.1007/978-3-032-17804-6_1), Novel Sensing for Robotics and Drones (Springer Book Chapter), Authors: A. James, A. Seth, E. Kuantama, R. Han, S. Mukhopadhyay.
